@@ -1,1 +1,1 @@
-echo 'GIF89a; <?php phpinfo(); ?>' > test.php.jpg
+echo 'GIF89a; <?php phpinfo(); ?>' > my-photo.php.jpg
